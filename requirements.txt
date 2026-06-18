@@ -1,0 +1,9 @@
+scapy
+
+Install:
+ 
+bash:
+pip install scapy
+
+Run:
+sudo python3 sniffer.py
