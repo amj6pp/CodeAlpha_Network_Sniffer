@@ -1,0 +1,14 @@
+Project Name:
+Basic Network Sniffer
+
+Description:
+This project captures packets flowing through the network and displays source and destination addresses and protocol information.
+
+Tools:
+Python
+Scapy
+
+Learning Outcomes:
+Network Traffic Analysis
+Packet Inspection
+Protocol Understanding
